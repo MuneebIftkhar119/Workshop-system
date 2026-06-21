@@ -3,6 +3,11 @@
 Semester project — Advanced Programming (COSC-5136), built to match the
 feature requirements document exactly.
 
+👥 Contributors
+
+Muneeb Iftikhar F23BDOCS1E02137
+
+M Shoaib F23BDOCS1E02171
 ## Tech Stack
 - C# / .NET 10, Windows Forms
 - SQL Server (raw ADO.NET via Microsoft.Data.SqlClient — no ORM)
