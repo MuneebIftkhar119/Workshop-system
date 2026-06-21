@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Controls\CustomersView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\DashboardView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\JobCardsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\PartsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\TechniciansView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\VehiclesView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdjustStockForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CustomerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\JobCardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\PartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\TechnicianForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\VehicleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
